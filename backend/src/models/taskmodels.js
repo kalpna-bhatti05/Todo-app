@@ -1,0 +1,22 @@
+import mongoose from "mongoose";
+const taskSchema = new mongoose.Schema ({
+    task :{
+        type : String,
+        required : true,
+   
+    },
+       complete :{
+        type : Boolean,
+        required : false,
+                },
+            },
+       
+                {timestamps: true,
+
+       }
+
+);
+
+const Task = mongoose.model("Task", taskSchema);
+
+export default Task;

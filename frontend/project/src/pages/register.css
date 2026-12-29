@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #f5f5f7;
+}
+
+.register-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 32px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.register-box h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #111111;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.register-box input:focus {
+    border-color: #111111;
+}
+
+.register-box button {
+    width: 100%;
+    padding: 12px;
+    background: #111111;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.register-box button:hover {
+    background: #333333;
+}
+
+.register-box p {
+    text-align: center;
+    font-size: 14px;
+    color: #555555;
+}
+
+.register-box a {
+    color: #111111;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-box a:hover {
+    text-decoration: underline;
+}
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    width: 100%;
+    padding: 12px 60px 12px 12px;
+}
+
+.password-box span {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #007bff;
+    font-size: 14px;
+}

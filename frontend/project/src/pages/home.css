@@ -1,0 +1,250 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container {
+  min-height: 100vh;
+  background: #f5f3ff;
+  font-family: Arial, sans-serif;
+  padding-bottom: 30px;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo h2 {
+  color: #6c4ce8;
+  font-size: 24px;
+}
+
+.nav-link {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-link a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link a:hover {
+  color: #6c4ce8;
+}
+
+/* Hero Section */
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #6c4ce8;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.hero p {
+  font-size: 22px;
+  color: #444343;
+}
+
+/* Task Section */
+
+.to-do {
+  text-align: center;
+  margin-top: 65px;
+}
+
+.to-do h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 28px;
+}
+
+/* Main Input */
+
+.home-container > input {
+  display: block;
+  width: 500px;
+  max-width: 90%;
+  height: 62px;
+  padding: 15px;
+  margin: 0 auto 22px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  font-size: 18px;
+  outline: none;
+  background: white;
+}
+
+.home-container > input:focus {
+  border-color: #6c4ce8;
+}
+
+/* Add Task Button */
+
+.home-container > button {
+  display: block;
+  margin: 0 auto;
+  padding: 16px 38px;
+  background: #6c4ce8;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-container > button:hover {
+  background: #5435c5;
+  transform: translateY(-2px);
+}
+
+/* Task List */
+
+.home-container > ul {
+  width: 500px;
+  max-width: 90%;
+  margin: 28px auto;
+  list-style: none;
+}
+
+.home-container li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: white;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  color: #333;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.home-container li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Task Buttons */
+
+.home-container li button {
+  padding: 10px 18px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Edit Button */
+
+.home-container li button:first-of-type {
+  background: #6c4ce8;
+}
+
+.home-container li button:first-of-type:hover {
+  background: #5435c5;
+}
+
+/* Delete / Cancel Button */
+
+.home-container li button:last-of-type {
+  background: red;
+}
+
+.home-container li button:last-of-type:hover {
+  background: darkred;
+}
+
+/* Update Button */
+
+.home-container li button:only-of-type {
+  background: #16a34a;
+}
+
+.home-container li button:only-of-type:hover {
+  background: #15803d;
+}
+
+/* Edit Input */
+
+.home-container li input {
+  width: 45%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.home-container li input:focus {
+  border-color: #6c4ce8;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .nav-link {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .to-do {
+    margin-top: 50px;
+  }
+
+  .home-container li {
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+
+  .home-container li button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
